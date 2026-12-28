@@ -16,15 +16,17 @@ PoE2 Wealth Tracker wertet manuell erfasste Stash-Tabs lokal aus und berechnet d
 Die passende Datei mit der Endung `.zip.sha256` im selben Release herunterladen. Mit PowerShell im Downloadordner die Prüfsumme berechnen und mit dem Wert in der Datei vergleichen.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\PoE2WealthTracker-1.0.1-win-x64.zip
+Get-FileHash -Algorithm SHA256 .\PoE2WealthTracker-1.0.5-win-x64.zip
 ```
 
 Der Windows-Build ist nicht digital signiert. Bei einer abweichenden Prüfsumme die Datei nicht starten.
 
 ## Erste Schritte
 
-Im Hauptfenster die Liga auswählen und **Stash scanner** öffnen. Einen Screenshot importieren oder **Auto** wählen, **Enable hotkey** aktivieren und im Spiel bei geöffnetem Stash einmal F8 drücken. Falls Referenzen fehlen, **Prepare icons** für das gewünschte Fach verwenden.
+1. Im Hauptfenster die Liga auswählen und **Stash scanner** öffnen. Das öffentliche Paket enthält keine Spielgrafiken. Mit **Prepare all tabs** die Referenzbilder für alle Spezialfächer laden oder mit **Prepare icons** ein einzelnes Fach vorbereiten.
+2. **Auto** wählen, **Enable hotkey** einschalten und bei geöffnetem Stash die ausgewählte Funktionstaste einmal drücken. Alternativ ein Originalbild importieren. Ein kleiner, klickdurchlässiger FPS-Zähler kann aktiv bleiben. Das Fach muss frei sichtbar sein.
+3. Bei 1440p erkennt Version 1.0.5 die Rahmen von **Runes II** (Kalguuran Runes), **Soul Cores**, **Idols** und **Expedition**. Wenn mehrere Runen das gleiche Symbol verwenden, die Zeile **Choose** auswählen und den Namen im Spiel prüfen. Mit **Remember rune for this slot** und **Apply edit** lässt sich die Auswahl für diesen Platz speichern.
 
-Ab v1.0.1 nutzt der Scanner bei Currency und Abyss zusätzlich die Slot-Hintergründe zur Ausrichtung. Vor **Save scan** die Rahmen, Items und Stapelmengen prüfen. **Dashboard** zeigt den Bestand. Unter **Farming sessions** lassen sich Runs und Erträge vergleichen.
+Vor **Save scan** die Rahmen, Items und Stapelmengen prüfen. **Dashboard** zeigt den Bestand. Unter **Farming sessions** lassen sich Runs und Erträge vergleichen.
 
 This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
